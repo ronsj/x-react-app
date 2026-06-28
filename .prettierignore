@@ -9,3 +9,6 @@ yarn.lock
 out
 build
 dist
+.tamagui
+**/tamagui.generated.css
+next-env.d.ts
