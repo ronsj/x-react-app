@@ -1,20 +1,23 @@
-import { H1, Paragraph, YStack } from 'tamagui';
+import { Platform } from 'react-native';
+import { H1, Paragraph, YStack, XStack, Input, Button } from 'tamagui';
 
 export function HomeScreen() {
   return (
     <YStack
+      p="$4"
+      gap="$2"
       style={{
         flex: 1,
         alignItems: 'center',
         justifyContent: 'center',
-        minHeight: '100%',
-        padding: 16,
-        gap: 8,
+        ...(Platform.OS === 'web' ? { minHeight: '100vh' } : {}),
       }}
     >
-      <H1 color="$color">x-react-app</H1>
-      <Paragraph color="$color">
-        Web interface powered by Next.js and Tamagui!
+      <H1 color="$color" style={{ textAlign: 'center' }}>
+        x-react-app
+      </H1>
+      <Paragraph color="$color" style={{ textAlign: 'center' }}>
+        Next.js + React Native
       </Paragraph>
     </YStack>
   );
