@@ -1,0 +1,27 @@
+{
+  "name": "@pickle-q/ui",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./tamagui.config": "./tamagui.config.ts",
+    "./home-screen": "./src/screens/home-screen.tsx",
+    "./explore-screen": "./src/screens/explore-screen.tsx"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@tamagui/config": "^2.3.3",
+    "tamagui": "^2.3.3"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "react-native": ">=0.85"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "5.9.2"
+  }
+}
