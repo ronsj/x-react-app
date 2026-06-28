@@ -935,7 +935,7 @@ function HomeScreen() {
       padding: "$4",
       gap: "$2",
       children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(H1, { color: "$color", children: "Pickle Q" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(H1, { color: "$color", children: "x-react-app" }),
         /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Paragraph, { color: "$color", children: "Web interface powered by Next.js and Tamagui." })
       ]
     }

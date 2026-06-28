@@ -3,8 +3,8 @@ import '../public/tamagui.generated.css';
 import { NextTamaguiProvider } from './NextTamaguiProvider';
 
 export const metadata: Metadata = {
-  title: 'Pickle Q',
-  description: 'Pickle Q web interface',
+  title: 'x-react-app',
+  description: 'x-react-app web interface',
 };
 
 export default function RootLayout({

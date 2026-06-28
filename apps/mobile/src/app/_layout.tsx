@@ -4,7 +4,7 @@ import { TamaguiProvider } from 'tamagui';
 
 import { AnimatedSplashOverlay } from '@/components/animated-icon';
 import AppTabs from '@/components/app-tabs';
-import tamaguiConfig from '@pickle-q/ui/tamagui.config';
+import tamaguiConfig from '@x-react-app/ui/tamagui.config';
 
 if (Platform.OS === 'web') {
   require('@/global.css');

@@ -1,4 +1,4 @@
-import { HomeScreen } from '@pickle-q/ui';
+import { HomeScreen } from '@x-react-app/ui';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 export default function Home() {

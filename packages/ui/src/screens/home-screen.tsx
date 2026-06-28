@@ -12,7 +12,7 @@ export function HomeScreen() {
         gap: 8,
       }}
     >
-      <H1 color="$color">Pickle Q</H1>
+      <H1 color="$color">x-react-app</H1>
       <Paragraph color="$color">
         Web interface powered by Next.js and Tamagui!
       </Paragraph>

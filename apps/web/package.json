@@ -14,7 +14,7 @@
     "@tamagui/next-theme": "^2.3.3",
     "@tamagui/react-native-svg": "^2.3.3",
     "next": "16.3.0-preview.5",
-    "@pickle-q/ui": "*",
+    "@x-react-app/ui": "*",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-native": "0.85.3",

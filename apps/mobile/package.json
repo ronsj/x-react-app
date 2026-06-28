@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "dependencies": {
     "@expo/ui": "~56.0.18",
-    "@pickle-q/ui": "*",
+    "@x-react-app/ui": "*",
     "@tamagui/babel-plugin": "^2.3.3",
     "@tamagui/config": "^2.3.3",
     "@tamagui/metro-plugin": "^2.3.3",

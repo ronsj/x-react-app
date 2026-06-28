@@ -3,7 +3,7 @@
 import { ReactNode } from 'react';
 import { NextThemeProvider, useRootTheme } from '@tamagui/next-theme';
 import { TamaguiProvider } from 'tamagui';
-import tamaguiConfig from '@pickle-q/ui/tamagui.config';
+import tamaguiConfig from '@x-react-app/ui/tamagui.config';
 
 export function NextTamaguiProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useRootTheme();

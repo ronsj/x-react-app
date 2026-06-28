@@ -1,4 +1,4 @@
-import { ExploreScreen } from '@pickle-q/ui';
+import { ExploreScreen } from '@x-react-app/ui';
 import { version } from 'expo/package.json';
 import { ScrollView, useColorScheme } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
